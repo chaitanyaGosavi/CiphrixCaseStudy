@@ -1,0 +1,21 @@
+# ===========================
+# Node / NPM
+# ===========================
+node_modules/
+client/node_modules/
+server/node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# ===========================
+# Environment Variables
+# ===========================
+.env
+client/.env
+server/.env
+
+# ===========================
+# Build / Dist folders
+# ===========================
+client/dist/
+server/dist/
